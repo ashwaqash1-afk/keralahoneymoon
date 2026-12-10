@@ -686,7 +686,7 @@ section {
    10. WHY CHOOSE US / BRAND PROMISE
    ========================================== */
 .why {
-     background:linear-gradient(100deg,rgba(12,42,33,.9),rgba(12,42,33,.66)),url('keralahoneymoon/image/beach.jpg') center/cover;
+     background:linear-gradient(100deg,rgba(12,42,33,.9),rgba(12,42,33,.66)),url('/keralahoneymoon/image/beach.jpg') center/cover;
     color:white;
 }.why-grid {
     display:grid;
