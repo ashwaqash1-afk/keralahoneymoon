@@ -325,7 +325,7 @@ section {
 }.intro-visual {
     min-height:520px;
     position:relative;
-    background:linear-gradient(150deg,rgba(22,63,49,.1),rgba(22,63,49,.02)),url('https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80') center/cover;
+    background:linear-gradient(150deg,rgba(22,63,49,.1),rgba(22,63,49,.02)),url('/keralahoneymoon/image/pack3.jpg') center/cover;
     background-color:#c8d1b8;
     
 }.intro-visual:after {
@@ -686,7 +686,7 @@ section {
    10. WHY CHOOSE US / BRAND PROMISE
    ========================================== */
 .why {
-     background:linear-gradient(100deg,rgba(12,42,33,.9),rgba(12,42,33,.66)),url('/image/beach.png') center/cover;
+     background:linear-gradient(100deg,rgba(12,42,33,.9),rgba(12,42,33,.66)),url('keralahoneymoon/image/beach.jpg') center/cover;
     color:white;
 }.why-grid {
     display:grid;
